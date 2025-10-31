@@ -1,0 +1,350 @@
+IdEmpleado,IdGrupoTrabajo,Rol,Estado
+283,5,SUP/Maquinista,ALTA
+31000258,5,SUP/Maquinista,ALTA
+3089,5,Maquinista,ALTA
+31000312,5,Maquinista,ALTA
+31000167,5,Maquinista,ALTA
+31000298,5,Maquinista,ALTA
+3062,5,Maquinista,ALTA
+3411,5,1º Ayudante,ALTA
+3391,5,1º Ayudante,ALTA
+3180,5,1º Ayudante,ALTA
+3863,5,1º Ayudante,ALTA
+3876,5,2º Ayudante,ALTA
+3913,5,2º Ayudante,ALTA
+3914,5,2º Ayudante,ALTA
+3947,5,2º Ayudante,ALTA
+3703,5,2º Ayudante,ALTA
+3421,5,1º Ayudante,BAJA
+3619,5,1º Ayudante,BAJA
+34,5,SUP/Maquinista,BAJA
+3760,5,2º Ayudante,BAJA
+3756,5,2º Ayudante,BAJA
+3521,5,1º Ayudante,BAJA
+3197,5,2º Ayudante,BAJA
+3792,5,2º Ayudante,BAJA
+3805,5,2º Ayudante,BAJA
+3855,5,2º Ayudante,BAJA
+3599,5,2º Ayudante,BAJA
+3894,5,2º Ayudante,BAJA
+342,5,Maquinista,BAJA
+3834,5,2º Ayudante,BAJA
+3508,20,Almacén,ALTA
+3689,20,Almacén,ALTA
+3838,20,Almacén,ALTA
+3772,20,Almacén,ALTA
+3801,20,Almacén,OTRO DPTO
+3077,20,Almacén,OTRO DPTO
+1094,20,Almacén,OTRO DPTO
+3811,20,Almacén,BAJA
+3961,20,Almacén,BAJA
+3137,15,Responsable,ALTA
+31000252,15,Oficial,ALTA
+3130,15,Oficial,ALTA
+3289,15,Oficial,ALTA
+3762,15,Ayudante,ALTA
+1079,6,Impresor,ALTA
+1155,6,Impresor,ALTA
+1227,6,Impresor,ALTA
+3072,6,Impresor,ALTA
+3298,6,Impresor,ALTA
+3395,6,Impresor,ALTA
+1235,6,Impresor,ALTA
+3640,6,Impresor,ALTA
+3670,6,Impresor,ALTA
+3639,6,Ayudante de impresión,ALTA
+789,6,Ayudante de impresión,ALTA
+3748,6,Ayudante de impresión,ALTA
+3781,6,Ayudante de impresión,ALTA
+3856,6,Ayudante de impresión,ALTA
+3883,6,Ayudante de impresión,ALTA
+3858,6,Ayudante de impresión,ALTA
+3810,6,Ayudante de impresión,ALTA
+3906,6,Ayudante de impresión,ALTA
+3919,6,Ayudante de impresión,ALTA
+3952,6,Ayudante de impresión,ALTA
+63,8,Montador,ALTA
+202,8,Montador,ALTA
+263,8,Montador,ALTA
+358,8,Montador,ALTA
+951,8,Montador,ALTA
+3636,8,Montador,ALTA
+3415,8,Montador,ALTA
+3676,8,Montador,ALTA
+176,8,Auxiliar de montaje,ALTA
+3872,8,Auxiliar de montaje,ALTA
+3673,6,Impresor,ALTA
+3282,9,Tintas,ALTA
+3558,9,Tintas,ALTA
+3278,9,Tintas,ALTA
+3751,9,Tintas,ALTA
+323,10,Servicios,ALTA
+1029,10,Servicios,ALTA
+3322,10,Servicios,ALTA
+3840,10,Servicios,ALTA
+3476,6,Ayudante de impresión,OTRO DPTO
+3565,6,Ayudante de impresión,OTRO DPTO
+3613,8,Montador,OTRO DPTO
+3850,6,Ayudante de impresión,BAJA
+3162,6,,BAJA
+3870,6,,BAJA
+423,6,,BAJA
+3803,6,,BAJA
+3658,6,,BAJA
+3790,6,,BAJA
+3353,6,,BAJA
+3743,6,,BAJA
+3753,6,,BAJA
+3607,6,,BAJA
+3486,6,,BAJA
+3612,6,,BAJA
+3354,6,,BAJA
+3454,6,,BAJA
+3311,6,,BAJA
+3537,6,,BAJA
+3062,6,,BAJA
+3709,6,,BAJA
+3354,6,,BAJA
+3672,6,,BAJA
+3724,6,,BAJA
+3570,6,,BAJA
+3770,6,,BAJA
+3746,6,,BAJA
+3667,6,,BAJA
+3716,6,,BAJA
+3529,10,Servicios,BAJA
+3083,1,Supervisor,ALTA
+3141,1,Laminador,ALTA
+3255,1,Laminador,ALTA
+3330,1,Laminador,ALTA
+3483,1,Laminador,ALTA
+3565,1,Laminador,ALTA
+3270,1,Supervisor,ALTA
+3696,1,Laminador,ALTA
+3701,1,Laminador,ALTA
+3702,1,Laminador,ALTA
+1190,1,Laminador,ALTA
+3476,1,Laminador,ALTA
+3557,1,Laminador,ALTA
+3767,1,Laminador,ALTA
+3806,1,Laminador,ALTA
+119,1,Mandrilero,ALTA
+3623,2,Rebobinador Muller,ALTA
+3627,2,Rebobinador Muller,ALTA
+3234,2,Rebobinador Comexi,ALTA
+3475,2,Rebobinador Muller,ALTA
+3642,1,Laminador,ALTA
+3543,1,Laminador,ALTA
+3659,2,Rebobinador Comexi,ALTA
+3700,2,Rebobinador Kampf,ALTA
+3863,2,Rebobinador Kampf,ALTA
+3862,2,Auxiliar de Rebobinado,ALTA
+3912,1,Ayudante de Laminación,ALTA
+3926,2,Auxiliar de Rebobinado,ALTA
+3921,2,Rebobinador Kampf,ALTA
+3676,1,,OTRO DPTO
+3415,1,,OTRO DPTO
+3072,1,,OTRO DPTO
+3867,1,Laminador,BAJA
+3882,1,Laminador,BAJA
+3864,2,Auxiliar de Rebobinado,BAJA
+3871,2,Auxiliar de Rebobinado,BAJA
+3880,1,,BAJA
+3588,1,,BAJA
+3772,1,,BAJA
+3848,1,,BAJA
+3397,1,,BAJA
+3488,1,,BAJA
+3703,1,,BAJA
+262,1,,BAJA
+3711,1,,BAJA
+1212,1,,BAJA
+3004,1,,BAJA
+3003,1,,BAJA
+3602,1,,BAJA
+3617,1,,BAJA
+3434,1,,BAJA
+3085,1,,BAJA
+3090,1,,BAJA
+3487,1,,BAJA
+3336,1,,BAJA
+3344,1,,BAJA
+3387,1,,BAJA
+3275,1,,BAJA
+3323,1,,BAJA
+3062,1,,BAJA
+1321,1,,BAJA
+3529,1,,BAJA
+3662,1,,BAJA
+223,1,,BAJA
+3398,1,,BAJA
+3046,1,,BAJA
+698,3,Sup/Maquinista,ALTA
+1030,3,Maquinista 205,ALTA
+3584,3,Maquinista 205,ALTA
+3731,3,Maquinista 205,ALTA
+3874,3,Maquinista 205,ALTA
+164,3,Maquinista 210,ALTA
+3865,3,Maquinista 210,ALTA
+3589,3,Maquinista 210,ALTA
+683,3,Maquinista 218,ALTA
+1044,3,Maquinista 218,ALTA
+3613,3,Maquinista 220,ALTA
+140,3,Maquinista 220,ALTA
+3415,3,Maquinista 220,OTRO DPTO
+3659,3,Maquinista 218,OTRO DPTO
+3270,3,,OTRO DPTO
+3543,3,,OTRO DPTO
+3475,3,,OTRO DPTO
+3072,3,,OTRO DPTO
+128,3,,OTRO DPTO
+3074,3,,BAJA
+3714,3,,BAJA
+3672,3,,BAJA
+3546,3,,BAJA
+254,3,,BAJA
+3003,3,,BAJA
+3203,3,,BAJA
+3327,3,,BAJA
+3328,3,,BAJA
+3388,3,,BAJA
+3451,3,,BAJA
+3500,3,,BAJA
+38,3,,BAJA
+89,3,,BAJA
+1063,3,,BAJA
+3583,3,,BAJA
+3592,3,,BAJA
+3606,3,,BAJA
+3575,3,,BAJA
+3884,3,,BAJA
+3868,3,,BAJA
+128,4,SUP/Maquinista,ALTA
+245,4,SUP/Maquinista,ALTA
+3065,4,SUP/Maquinista,ALTA
+3066,4,SUP/Maquinista,ALTA
+268,4,SUP/Maquinista,ALTA
+3621,4,SUP/Maquinista,ALTA
+308,4,Maquinista B&B,ALTA
+3686,4,Ayudante B&B,ALTA
+3240,4,Maquinista B&B,ALTA
+3735,4,Ayudante B&B,ALTA
+648,4,Ayudante B&B,ALTA
+3203,4,Maquinista B&B,ALTA
+3470,4,Ayudante B&B,ALTA
+3712,4,Ayudante B&B,ALTA
+3533,4,Maquinista B&B,ALTA
+3842,4,Ayudante B&B,ALTA
+3260,4,Maquinista B&B,ALTA
+3519,4,Ayudante B&B,ALTA
+3474,4,Maquinista B&B,ALTA
+3757,4,Ayudante B&B,ALTA
+3333,4,Maquinista B&B 123,ALTA
+1199,4,Maquinista B&B 123,ALTA
+3846,4,Ayudante B&B 123,ALTA
+3392,4,Maquinista B&B 123,ALTA
+3335,4,Ayudante B&B 123,ALTA
+3235,4,Maquinista Totani,ALTA
+1167,4,Maquinista Totani,ALTA
+3664,4,Maquinista Totani,ALTA
+3736,4,Ayudante Totani,ALTA
+3491,4,Maquinista Totani,ALTA
+3479,4,Maquinista Totani,ALTA
+3490,4,Maquinista Totani,ALTA
+3484,4,Ayudante Totani,ALTA
+3404,4,Maquinista Totani,ALTA
+3836,4,Ayudante Totani,ALTA
+3437,4,Maquinista Totani,ALTA
+3684,4,Maquinista Totani,ALTA
+3504,4,Maquinista Totani,ALTA
+3407,4,Maquinista Totani,ALTA
+3505,4,Maquinista Totani,ALTA
+3628,4,Ayudante B&B,ALTA
+3878,4,Ayudante B&B,ALTA
+3886,4,Ayudante Totani,ALTA
+3885,4,Ayudante B&B 123,ALTA
+3877,4,Ayudante B&B 123,ALTA
+3869,4,Ayudante B&B,ALTA
+3896,4,Ayudante B&B,ALTA
+3908,4,Ayudante B&B,ALTA
+3911,4,Ayudante B&B,ALTA
+3903,4,Maquinista B&B,ALTA
+3950,4,Ayudante Totani,ALTA
+3958,4,Ayudante Totani,ALTA
+3954,4,Ayudante B&B 123,ALTA
+3759,4,Ayudante Totani,OTRO DPTO
+3520,4,Ayudante B&B,OTRO DPTO
+3417,4,SUP/Maquinista,OTRO DPTO
+3909,4,Ayudante B&B,BAJA TEMP.
+3625,4,Ayudante Totani,BAJA TEMP.
+3951,4,Ayudante B&B,BAJA
+3723,4,Ayudante B&B 123,BAJA
+3901,4,,BAJA
+3849,4,,BAJA
+3618,4,,BAJA
+3819,4,,BAJA
+3720,4,,BAJA
+3717,4,,BAJA
+3771,4,Ayudante Totani,BAJA
+3764,4,Ayudante B&B 123,BAJA
+3791,4,Ayudante B&B,BAJA
+3691,4,Ayudante B&B 123,BAJA
+3783,4,Ayudante B&B 123,BAJA
+3749,4,Ayudante B&B 123,BAJA
+3754,4,Ayudante Totani,BAJA
+3750,4,Ayudante Totani,BAJA
+3739,4,Ayudante Totani,BAJA
+3568,4,Ayudante B&B 123,BAJA
+3611,4,Ayudante Totani,BAJA
+3841,4,Ayudante Totani,BAJA
+3715,4,Ayudante B&B 123,BAJA
+3666,4,Ayudante B&B,BAJA
+3615,4,,BAJA
+3445,4,,BAJA
+3038,4,,BAJA
+3458,4,,BAJA
+3562,4,,BAJA
+3693,4,,BAJA
+3694,4,,BAJA
+3620,4,,BAJA
+3616,4,,BAJA
+3683,4,Ayudante B&B,BAJA
+3540,4,Ayudante B&B 123,BAJA
+3755,4,Ayudante Totani,BAJA
+3747,4,Ayudante B&B 123,BAJA
+3825,4,Ayudante B&B,BAJA
+3794,4,,BAJA
+3467,7,Granceadora,ALTA
+3860,7,Granceadora,ALTA
+3857,7,Granceadora,ALTA
+3608,7,Granceadora,BAJA
+3786,7,Granceadora,BAJA
+3802,7,Granceadora,BAJA
+3643,7,Granceadora,BAJA
+863,18,Sup/Almacén,ALTA
+1189,18,Sup/Almacén,ALTA
+3651,18,Carretillero,ALTA
+3515,18,Carretillero,ALTA
+3473,18,Carretillero,ALTA
+3077,18,Carretillero,ALTA
+1094,18,Carretillero,ALTA
+3572,18,Carretillero,ALTA
+3492,18,Carretillero,ALTA
+3738,18,Carretillero,ALTA
+3852,18,Carretillero,ALTA
+3900,18,Carretillero,ALTA
+3677,18,Almacén,ALTA
+3662,18,Almacén,ALTA
+3326,18,Almacén,ALTA
+31000308,18,Transportista,ALTA
+3729,18,Transportista,ALTA
+3447,19,Sup/Almacén,ALTA
+3603,19,Carretillero,ALTA
+3719,19,Carretillero,ALTA
+3681,19,Carretillero,ALTA
+3610,19,Carretillero,ALTA
+3705,19,Carretillero,ALTA
+3758,19,Carretillero,ALTA
+3,,Carretillero,ALTA
+3096,,Carretillero,ALTA
+,GrupoTrabajo,Rol actual,ESTADO DEL OPERARIO

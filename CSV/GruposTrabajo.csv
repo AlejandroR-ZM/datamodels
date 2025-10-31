@@ -1,0 +1,21 @@
+nombre,idDepartamento
+Laminacion,1
+Rebobinado,1
+Confeccion Zermatt,2
+Confeccion Zerflex,23
+Extrusion,16
+Impresion,1
+Preflex,31
+Montaje,1
+Tintas,1
+Servicios,1
+Calidad Plascer,19
+Calidad Zermatt,12
+Calidad Zerflex,25
+Mantenimiento Zermatt,4
+Mantenimiento Plascer,18
+Mantenimiento Zerflex,NULL
+Oficina Tecnica,5
+Almacen Zermatt,3
+Almacen Zerflex,24
+Almacen Plascer,26

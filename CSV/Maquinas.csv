@@ -1,0 +1,27 @@
+id,nombre,grupoId, grupo_asignacion_id
+118,Baumer 1,4,6
+120,Baumer 2,4,6
+123,Baumer 3,4,6
+119,Totani 1,4,6
+122,Totani 2,4,6
+125,Totani 3,4,6
+C205,Maq.205,3,5
+C210,Maq.210,3,5
+C215,Maq.215,3,5
+C218,Maq.218,3,5
+C220,Maq.220,3,5
+505,Varex 2,5,1
+501,Kirion,5,1
+504,Varex 1,5,1
+507,Varex 3,5,1
+I113,Astraflex 10,6,3
+I114,Astraflex 8,6,3
+I115,Miraflex,6,3
+I116,Novoflex,6,3
+126,SuperCombi 5000,1,4
+121,Bobst,1,4
+117,Combi,1,4
+116,Simplex,1,4
+124,Comexi,2,4
+115,Kampf,2,4
+111,Muller,2,4

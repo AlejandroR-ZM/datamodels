@@ -1,0 +1,49 @@
+IdEmpleado,IdGrupoTrabajo,Rol,Estado
+128.0,3,,OTRO DPTO
+128.0,4,SUP/Maquinista,ALTA
+1094.0,20,Almacén,OTRO DPTO
+1094.0,18,Carretillero,ALTA
+3003.0,3,,BAJA
+3003.0,1,,BAJA
+3062.0,6,,BAJA
+3062.0,5,Maquinista,ALTA
+3072.0,1,,OTRO DPTO
+3072.0,6,Impresor,ALTA
+3072.0,3,,OTRO DPTO
+3077.0,18,Carretillero,ALTA
+3077.0,20,Almacén,OTRO DPTO
+3203.0,4,Maquinista B&B,ALTA
+3203.0,3,,BAJA
+3270.0,1,Supervisor,ALTA
+3270.0,3,,OTRO DPTO
+3354.0,6,,BAJA
+3354.0,6,,BAJA
+3415.0,8,Montador,ALTA
+3415.0,1,,OTRO DPTO
+3415.0,3,Maquinista 220,OTRO DPTO
+3475.0,3,,OTRO DPTO
+3475.0,2,Rebobinador Muller,ALTA
+3476.0,6,Ayudante de impresión,OTRO DPTO
+3476.0,1,Laminador,ALTA
+3529.0,1,,BAJA
+3529.0,10,Servicios,BAJA
+3543.0,3,,OTRO DPTO
+3543.0,1,Laminador,ALTA
+3565.0,1,Laminador,ALTA
+3565.0,6,Ayudante de impresión,OTRO DPTO
+3613.0,3,Maquinista 220,ALTA
+3613.0,8,Montador,OTRO DPTO
+3659.0,2,Rebobinador Comexi,ALTA
+3659.0,3,Maquinista 218,OTRO DPTO
+3662.0,1,,BAJA
+3662.0,18,Almacén,ALTA
+3672.0,3,,BAJA
+3672.0,6,,BAJA
+3676.0,1,,OTRO DPTO
+3676.0,8,Montador,ALTA
+3703.0,5,2º Ayudante,ALTA
+3703.0,1,,BAJA
+3772.0,1,,BAJA
+3772.0,20,Almacén,ALTA
+3863.0,5,1º Ayudante,ALTA
+3863.0,2,Rebobinador Kampf,ALTA
